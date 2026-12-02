@@ -55,5 +55,4 @@ BHSc (Hons) in Health Information and Communication Technology (HICT)
 Gampaha Wickramarachchi University of Indigenous Medicine
 
 ## 📌 Project Status
-
-Under Development
+Completed – Final Academic Project Version
